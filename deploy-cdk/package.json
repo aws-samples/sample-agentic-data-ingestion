@@ -21,7 +21,7 @@
     "test:integration": "vitest run test/integration.test.ts"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.273.0",
+    "aws-cdk-lib": "^2.280.0",
     "constructs": "^10.4.0"
   },
   "devDependencies": {
