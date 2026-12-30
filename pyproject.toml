@@ -12,7 +12,7 @@ dev = [
     "boto3-stubs[dynamodb,s3,sqs,stepfunctions,glue,events,lambda,logs,cloudwatch]>=1.36.0",
     "openpyxl>=3.1.0",
     "websocket-client>=1.6.0",
-    "pyarrow>=14.0.0",
+    "pyarrow>=26.0.1",
     # Dev-only Avro writer for tests/fixtures/data/generate_binary_fixtures.py.
     # Deliberately NOT in the Lambda layer: it needs 12.70 MiB against 2.14 MiB
     # of headroom, so schema_extract parses the OCF header by hand instead
